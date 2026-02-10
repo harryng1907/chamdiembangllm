@@ -1,0 +1,32 @@
+Hỏi: WiFi 6 mang lại những lợi ích nào cho người dùng?
+Đáp án: WiFi 6 mang lại nhiều lợi ích cho người dùng, bao gồm tốc độ nhanh hơn, độ trễ thấp hơn, tiết kiệm năng lượng hơn, tương thích tốt hơn và bảo mật tốt hơn.
+
+
+
+Hỏi: Các ứng dụng nào có thể hoạt động mượt mà hơn với WiFi 6?
+Đáp án: Các ứng dụng đòi hỏi băng thông cao như video 4K/8K, game trực tuyến, VR/AR và IoT có thể hoạt động mượt mà và ổn định hơn với WiFi 6.
+
+
+
+Hỏi: Công nghệ MU-MIMO trên WiFi 5 có hỗ trợ chiều nào?
+Đáp án: Công nghệ MU-MIMO trên WiFi 5 chỉ hỗ trợ trên chiều Download, chiều Upload không hỗ trợ.
+
+
+
+Hỏi: WiFi 6 có hỗ trợ các thiết bị nào kết nối nhanh hơn so với WiFi 5?
+Đáp án: WiFi 6 router giúp các thiết bị như smartphone và laptop kết nối nhanh hơn so với WiFi 5.
+
+
+
+Hỏi: WiFi 6 có vùng phủ rộng hơn WiFi 5 không?
+Đáp án: WiFi 6 có vùng phủ rộng hơn WiFi 5, hỗ trợ cả 2 tần số 2.4GHz và 5GHz, giúp client sử dụng WiFi trên modem WiFi 6 đảm bảo ở cả vị trí gần và xa modem.
+
+
+
+CÂU HỎI TÌNH HUỐNG (WiFi 6):
+
+
+
+Hỏi: Nếu một laptop sử dụng WiFi 6, nó có thể kết nối cả 2.4GHz và 5GHz không?
+Đáp án: Laptop sử dụng WiFi 6 có thể kết nối cả 2.4GHz và 5GHz, giúp cải thiện hiệu suất và giảm độ trễ trong kết nối.
+
